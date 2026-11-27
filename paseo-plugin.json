@@ -1,0 +1,9 @@
+{
+  "id": "paseo-antigravity-usage",
+  "name": "Antigravity Usage",
+  "description": "Displays Antigravity subscription remaining quota via the official agy CLI.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  }
+}
